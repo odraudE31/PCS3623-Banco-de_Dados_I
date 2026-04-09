@@ -6,7 +6,7 @@ Esta etapa apresenta a modelagem do Banco de Dados para o Sistema de Gestao de C
 
 ## 2. Entidades do sistema
 
-O modelo foi construído com 5 entidades, atendendo ao requisito minimo de 4 conjuntos de entidades.
+O modelo foi construido com 4 entidades, atendendo ao requisito minimo de 4 conjuntos de entidades.
 
 ### 2.1 Administradora
 Representa a empresa responsavel pela administracao de um ou mais fundos.
@@ -41,16 +41,7 @@ Atributos principais:
 - patrimonio_liquido
 - id_administradora
 
-### 2.4 Cota_Historico
-Representa o historico de valor da cota de cada fundo em uma data de referencia.
-
-Atributos principais:
-- id_cota_historico
-- id_fundo
-- data_referencia
-- valor_cota
-
-### 2.5 Participacao
+### 2.4 Participacao
 Representa a aplicacao feita por um cotista em um fundo.
 
 Atributos principais:
@@ -67,7 +58,6 @@ O modelo adota os seguintes relacionamentos:
 
 - Uma administradora pode administrar varios fundos.
 - Um fundo pertence a uma unica administradora.
-- Um fundo pode possuir varios registros de historico de cota.
 - Um cotista pode participar de varios fundos.
 - Um fundo pode receber participacoes de varios cotistas.
 - Cada participacao esta associada a um unico cotista e a um unico fundo.
@@ -90,7 +80,6 @@ O diagrama foi transformado nas seguintes tabelas:
 - administradora
 - cotista
 - fundo
-- cota_historico
 - participacao
 
 Cada tabela possui pelo menos 10 registros de exemplo inseridos no script SQL, atendendo ao requisito do trabalho.

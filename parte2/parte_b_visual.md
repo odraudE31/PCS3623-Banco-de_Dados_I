@@ -5,7 +5,6 @@
 ```mermaid
 erDiagram
     ADMINISTRADORA ||--o{ FUNDO : administra
-    FUNDO ||--o{ COTA_HISTORICO : possui
     COTISTA ||--o{ PARTICIPACAO : realiza
     FUNDO ||--o{ PARTICIPACAO : recebe
 
@@ -34,13 +33,6 @@ erDiagram
         decimal taxa_adm
         decimal patrimonio_liquido
         int id_administradora FK
-    }
-
-    COTA_HISTORICO {
-        int id_cota_historico PK
-        int id_fundo FK
-        date data_referencia
-        decimal valor_cota
     }
 
     PARTICIPACAO {
@@ -87,15 +79,6 @@ erDiagram
 | taxa_adm | NUMERIC(5,2) |  | Entre 0 e 20 |
 | patrimonio_liquido | NUMERIC(16,2) |  | Maior ou igual a zero |
 | id_administradora | INT | FK | Referencia administradora |
-
-### Cota_Historico
-
-| Campo | Tipo | Chave | Restricao |
-|---|---|---|---|
-| id_cota_historico | INT | PK | Identidade |
-| id_fundo | INT | FK | Referencia fundo |
-| data_referencia | DATE |  | Nao nulo |
-| valor_cota | NUMERIC(12,4) |  | Maior que zero |
 
 ### Participacao
 

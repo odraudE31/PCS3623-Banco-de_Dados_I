@@ -5,7 +5,6 @@
 BEGIN;
 
 DROP TABLE IF EXISTS participacao CASCADE;
-DROP TABLE IF EXISTS cota_historico CASCADE;
 DROP TABLE IF EXISTS fundo CASCADE;
 DROP TABLE IF EXISTS cotista CASCADE;
 DROP TABLE IF EXISTS administradora CASCADE;
@@ -42,19 +41,6 @@ CREATE TABLE fundo (
         ON DELETE RESTRICT,
     CONSTRAINT chk_taxa_adm CHECK (taxa_adm >= 0 AND taxa_adm <= 20),
     CONSTRAINT chk_patrimonio CHECK (patrimonio_liquido >= 0)
-);
-
-CREATE TABLE cota_historico (
-    id_cota_historico INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
-    id_fundo INT NOT NULL,
-    data_referencia DATE NOT NULL,
-    valor_cota NUMERIC(12,4) NOT NULL,
-    CONSTRAINT fk_cota_fundo FOREIGN KEY (id_fundo)
-        REFERENCES fundo(id_fundo)
-        ON UPDATE CASCADE
-        ON DELETE CASCADE,
-    CONSTRAINT uk_fundo_data UNIQUE (id_fundo, data_referencia),
-    CONSTRAINT chk_valor_cota CHECK (valor_cota > 0)
 );
 
 CREATE TABLE participacao (
@@ -115,19 +101,6 @@ INSERT INTO fundo (nome, cnpj, classe, taxa_adm, patrimonio_liquido, id_administ
 ('Horizon Macro Global', '20000000000008', 'MULTIMERCADO', 2.20, 134000000.00, 8),
 ('Icone Infraestrutura', '20000000000009', 'ACOES', 1.75, 92000000.00, 9),
 ('Jade Liquidez Diaria', '20000000000010', 'RENDA_FIXA', 0.90, 188000000.00, 10);
-
--- 10 registros em cota_historico
-INSERT INTO cota_historico (id_fundo, data_referencia, valor_cota) VALUES
-(1, '2026-01-31', 1.2450),
-(2, '2026-01-31', 1.3870),
-(3, '2026-01-31', 1.9120),
-(4, '2026-01-31', 1.1045),
-(5, '2026-01-31', 0.9840),
-(6, '2026-01-31', 1.5560),
-(7, '2026-01-31', 1.3010),
-(8, '2026-01-31', 1.7420),
-(9, '2026-01-31', 1.4680),
-(10, '2026-01-31', 1.0900);
 
 -- 10 registros em participacao
 INSERT INTO participacao (id_cotista, id_fundo, data_entrada, qtd_cotas, valor_medio) VALUES

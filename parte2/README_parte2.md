@@ -7,7 +7,7 @@ Este diretorio contem os arquivos da **Parte 2** do trabalho (modelagem):
 
 ## Requisitos atendidos
 
-- Minimo de 4 entidades no DER: atendido (5 entidades).
+- Minimo de 4 entidades no DER: atendido (4 entidades).
 - Tabelas resultantes do diagrama: atendido.
 - Minimo de 10 registros por tabela: atendido no script.
 

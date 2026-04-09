@@ -1,6 +1,5 @@
 erDiagram
     ADMINISTRADORA ||--o{ FUNDO : administra
-    FUNDO ||--o{ COTA_HISTORICO : possui
     COTISTA ||--o{ PARTICIPACAO : realiza
     FUNDO ||--o{ PARTICIPACAO : recebe
 
@@ -29,13 +28,6 @@ erDiagram
         decimal taxa_adm
         decimal patrimonio_liquido
         int id_administradora FK
-    }
-
-    COTA_HISTORICO {
-        int id_cota_historico PK
-        int id_fundo FK
-        date data_referencia
-        decimal valor_cota
     }
 
     PARTICIPACAO {
