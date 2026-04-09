@@ -1,5 +1,7 @@
 # Parte B - Modelagem Visual do Banco de Dados
 
+Esta representacao visual contempla 4 entidades: administradora, cotista, fundo e participacao.
+
 ## Diagrama Entidade-Relacionamento
 
 ```mermaid

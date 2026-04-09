@@ -4,6 +4,8 @@ Este diretorio contem os arquivos da **Parte 2** do trabalho (modelagem):
 
 - `modelagem_parte2.sql`: script SQL com criacao das tabelas e carga inicial de dados.
 - `der_parte2.mmd`: diagrama entidade-relacionamento em Mermaid.
+- `modelagem_secao_b.md`: descricao textual da modelagem conceitual e relacional.
+- `parte_b_visual.md`: visao visual (Mermaid + tabelas resultantes).
 
 ## Requisitos atendidos
 

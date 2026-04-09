@@ -88,6 +88,8 @@ Cada tabela possui pelo menos 10 registros de exemplo inseridos no script SQL, a
 
 - Script SQL com criacao das tabelas e carga de dados: [modelagem_parte2.sql](modelagem_parte2.sql)
 - Diagrama entidade-relacionamento em Mermaid: [der_parte2.mmd](der_parte2.mmd)
+- Documentacao textual da secao B: [modelagem_secao_b.md](modelagem_secao_b.md)
+- Documentacao visual da secao B: [parte_b_visual.md](parte_b_visual.md)
 
 ## 7. Observacao sobre a entidade Aplicacao
 
