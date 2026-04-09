@@ -1,0 +1,48 @@
+erDiagram
+    ADMINISTRADORA ||--o{ FUNDO : administra
+    FUNDO ||--o{ COTA_HISTORICO : possui
+    COTISTA ||--o{ PARTICIPACAO : realiza
+    FUNDO ||--o{ PARTICIPACAO : recebe
+
+    ADMINISTRADORA {
+        int id_administradora PK
+        string nome
+        string cnpj
+        string pais
+        date data_fundacao
+    }
+
+    COTISTA {
+        int id_cotista PK
+        string nome
+        string cpf
+        string email
+        string perfil_risco
+        date data_cadastro
+    }
+
+    FUNDO {
+        int id_fundo PK
+        string nome
+        string cnpj
+        string classe
+        decimal taxa_adm
+        decimal patrimonio_liquido
+        int id_administradora FK
+    }
+
+    COTA_HISTORICO {
+        int id_cota_historico PK
+        int id_fundo FK
+        date data_referencia
+        decimal valor_cota
+    }
+
+    PARTICIPACAO {
+        int id_participacao PK
+        int id_cotista FK
+        int id_fundo FK
+        date data_entrada
+        decimal qtd_cotas
+        decimal valor_medio
+    }

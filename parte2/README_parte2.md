@@ -1,0 +1,25 @@
+# Parte 2 - Modelagem do Banco de Dados
+
+Este diretorio contem os arquivos da **Parte 2** do trabalho (modelagem):
+
+- `modelagem_parte2.sql`: script SQL com criacao das tabelas e carga inicial de dados.
+- `der_parte2.mmd`: diagrama entidade-relacionamento em Mermaid.
+
+## Requisitos atendidos
+
+- Minimo de 4 entidades no DER: atendido (5 entidades).
+- Tabelas resultantes do diagrama: atendido.
+- Minimo de 10 registros por tabela: atendido no script.
+
+## Como executar o SQL (PostgreSQL)
+
+```bash
+psql -U seu_usuario -d seu_banco -f parte2/modelagem_parte2.sql
+```
+
+## Como visualizar o DER
+
+Opcoes:
+
+1. Abrir o arquivo `der_parte2.mmd` em uma extensao Mermaid no VS Code.
+2. Colar o conteudo no Mermaid Live Editor.
